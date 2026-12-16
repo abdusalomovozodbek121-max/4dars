@@ -1,0 +1,6 @@
+gap1 = input("1 - matnni kiriting : ").lower().split()
+gap2 = input("2 - matnni kiriting : ").lower().split()
+s1 = set(gap1)
+s2 = set(gap2)
+natija = s1.symmetric_difference(s2)
+print(sorted(natija))
